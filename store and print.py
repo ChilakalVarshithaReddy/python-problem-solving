@@ -41,3 +41,21 @@ length=10
 breadth=5
 area=length*breadth
 print("area:",+area)
+
+#problem 6: Voting Eligibility
+#Given:
+#age = 17
+# Check if age is greater than or equal to 18
+#Print True or False.
+
+age=17
+if age>=18:
+    print("True")
+else:
+    print("False")
+
+
+    product=0
+    for i in range(1,10):
+        product=product*i
+        print("Product",+product)
